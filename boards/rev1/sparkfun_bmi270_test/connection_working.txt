@@ -1,0 +1,54 @@
+Nucleo-L476RG
+	PC10 - SPI3_SCLK - Blue
+	PC11 - SPI3_MISO - Yellow
+	PC12 - SPI3_MOSI - Green
+	PB6 - Chip select - Red (active low)
+
+Sparkfun BMI270 - cut i2c pullups and cut ADR on back of PCB
+	SDA - Green - PICO - MOSI
+	SCL - Blue - SCLK
+	ADR - Yellow - POCI - MISO
+	CS - Red
+
+
+Chip select connected to PB6
+
+Works with code:
+
+uint8_t BMI270_ReadReg(uint8_t reg)
+{
+    uint8_t tx[2] = { reg | 0x80, 0x00 };
+    uint8_t rx[2] = { 0x00, 0x00 };
+
+    HAL_StatusTypeDef status;
+
+    // Select BMI270 (CSB active LOW)
+    HAL_GPIO_WritePin(GPIOB, GPIO_PIN_6, GPIO_PIN_RESET);
+
+    // Transmit register address and dummy byte
+    status = HAL_SPI_Transmit(&hspi3, tx, 2, 100);
+
+    if (status != HAL_OK)
+    {
+        HAL_GPIO_WritePin(GPIOB, GPIO_PIN_6, GPIO_PIN_SET);
+        printf("SPI TX Error: %d\r\n", status);
+        return 0xFF;
+    }
+
+    // Receive response
+    status = HAL_SPI_Receive(&hspi3, rx, 2, 100);
+
+    // Deselect BMI270
+    HAL_GPIO_WritePin(GPIOB, GPIO_PIN_6, GPIO_PIN_SET);
+
+    if (status != HAL_OK)
+    {
+        printf("SPI RX Error: %d\r\n", status);
+        return 0xFF;
+    }
+
+    printf("TX: %02X %02X\r\nRX: %02X %02X\r\n",
+           tx[0], tx[1], rx[0], rx[1]);
+
+    return rx[1];
+}
