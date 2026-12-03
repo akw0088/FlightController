@@ -234,6 +234,45 @@ void SPI1_bmi270_read_id_register()
 }
 
 
+uint8_t BMI270_ReadReg(uint8_t reg)
+{
+    uint8_t tx[2] = { reg | 0x80, 0x00 };
+    uint8_t rx[2] = { 0x00, 0x00 };
+
+    HAL_StatusTypeDef status;
+
+    // Select BMI270 (CSB active LOW)
+    HAL_GPIO_WritePin(SPI1_CS_GPIO_Port, SPI1_CS_Pin, GPIO_PIN_RESET);
+
+    // Transmit register address and dummy byte
+    status = HAL_SPI_Transmit(&hspi1, tx, 2, 100);
+
+    if (status != HAL_OK)
+    {
+        HAL_GPIO_WritePin(SPI1_CS_GPIO_Port, SPI1_CS_Pin, GPIO_PIN_SET);
+        printf("SPI TX Error: %d\r\n", status);
+        return 0xFF;
+    }
+
+    // Receive response
+    status = HAL_SPI_Receive(&hspi1, rx, 2, 100);
+
+    // Deselect BMI270
+    HAL_GPIO_WritePin(SPI1_CS_GPIO_Port, SPI1_CS_Pin, GPIO_PIN_SET);
+
+    if (status != HAL_OK)
+    {
+        printf("SPI RX Error: %d\r\n", status);
+        return 0xFF;
+    }
+
+    usb_printf("TX: %02X %02X\r\nRX: %02X %02X\r\n",
+           tx[0], tx[1], rx[0], rx[1]);
+
+    return rx[1];
+}
+
+
 
 void SPI3_sdcard_read_id_register()
 {
@@ -646,11 +685,11 @@ int main(void)
 
 //  SPI1_bmi270_read_id_register();
 
-  test_bmp280();
+//  test_bmp280();
 
-  SPI1_bmp280_read_id_register();
+//  SPI1_bmp280_read_id_register();
 
-  SPI1_bmi270_read_id_register();
+//  SPI1_bmi270_read_id_register();
 
   /* USER CODE END 2 */
 
@@ -683,7 +722,8 @@ int main(void)
 
 		  if (test_enable == '3')
 		  {
-			  SPI1_bmi270_read_id_register();
+//			  SPI1_bmi270_read_id_register();
+			  BMI270_ReadReg(0);
 		  }
 
 		  if (test_enable == '4')
@@ -1002,13 +1042,13 @@ static void MX_SPI1_Init(void)
   hspi1.Init.CLKPolarity = SPI_POLARITY_LOW;
   hspi1.Init.CLKPhase = SPI_PHASE_1EDGE;
   hspi1.Init.NSS = SPI_NSS_SOFT;
-  hspi1.Init.BaudRatePrescaler = SPI_BAUDRATEPRESCALER_2;
+  hspi1.Init.BaudRatePrescaler = SPI_BAUDRATEPRESCALER_32;
   hspi1.Init.FirstBit = SPI_FIRSTBIT_MSB;
   hspi1.Init.TIMode = SPI_TIMODE_DISABLE;
   hspi1.Init.CRCCalculation = SPI_CRCCALCULATION_DISABLE;
   hspi1.Init.CRCPolynomial = 7;
   hspi1.Init.CRCLength = SPI_CRC_LENGTH_DATASIZE;
-  hspi1.Init.NSSPMode = SPI_NSS_PULSE_DISABLE;
+  hspi1.Init.NSSPMode = SPI_NSS_PULSE_ENABLE;
   if (HAL_SPI_Init(&hspi1) != HAL_OK)
   {
     Error_Handler();
@@ -1359,12 +1399,12 @@ static void MX_GPIO_Init(void)
   GPIO_InitStruct.Pull = GPIO_NOPULL;
   HAL_GPIO_Init(GPIOC, &GPIO_InitStruct);
 
-  /*Configure GPIO pin : SPI1_CS_Pin */
-  GPIO_InitStruct.Pin = SPI1_CS_Pin;
+  /*Configure GPIO pins : SPI1_CS_Pin PA8 PA15 */
+  GPIO_InitStruct.Pin = SPI1_CS_Pin|GPIO_PIN_8|GPIO_PIN_15;
   GPIO_InitStruct.Mode = GPIO_MODE_OUTPUT_PP;
-  GPIO_InitStruct.Pull = GPIO_PULLUP;
+  GPIO_InitStruct.Pull = GPIO_NOPULL;
   GPIO_InitStruct.Speed = GPIO_SPEED_FREQ_LOW;
-  HAL_GPIO_Init(SPI1_CS_GPIO_Port, &GPIO_InitStruct);
+  HAL_GPIO_Init(GPIOA, &GPIO_InitStruct);
 
   /*Configure GPIO pins : PB0 PB1 PB10 PB11
                            PB15 LED1_Pin SPI3_CS_Pin */
@@ -1381,13 +1421,6 @@ static void MX_GPIO_Init(void)
   GPIO_InitStruct.Pull = GPIO_PULLUP;
   GPIO_InitStruct.Speed = GPIO_SPEED_FREQ_LOW;
   HAL_GPIO_Init(SPI2_CS_GPIO_Port, &GPIO_InitStruct);
-
-  /*Configure GPIO pins : PA8 PA15 */
-  GPIO_InitStruct.Pin = GPIO_PIN_8|GPIO_PIN_15;
-  GPIO_InitStruct.Mode = GPIO_MODE_OUTPUT_PP;
-  GPIO_InitStruct.Pull = GPIO_NOPULL;
-  GPIO_InitStruct.Speed = GPIO_SPEED_FREQ_LOW;
-  HAL_GPIO_Init(GPIOA, &GPIO_InitStruct);
 
 /* USER CODE BEGIN MX_GPIO_Init_2 */
 /* USER CODE END MX_GPIO_Init_2 */
