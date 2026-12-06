@@ -32,7 +32,6 @@ TODO:
 
 			
 To fix in Rev2:
-	Use PA9 for USB Detect, not PB2
 	Ensure Tag connect pinout matches what the adapters expect (so 0.1" header jumpers are not needed)
 	Connect SDI/SDO correctly on Gyro, Baro, and MAX OSD Chip
 	Resolve betaflight boot issue with generic STM32F7 firmware

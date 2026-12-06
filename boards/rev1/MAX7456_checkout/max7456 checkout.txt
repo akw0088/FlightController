@@ -1,0 +1,29 @@
+So, want to check if this is working with SPI and the analog video overlay
+
+I have used three of five circuit boards (two unused so far)
+
+1st board: had a short and killed 5v to 3.3v LDO.
+	Added MAX7456 to this board (IMG_9416 - Copy.jpg)
+	Will remove LDO (leaving only USB 5v, MAX uses 5v only)
+	Can run video tests on this one, no SPI possible without MCU
+
+2nd board: MCU successfully comes up, flipped SPI bus on the Gyro
+	Leaving this board alone, want to test betaflight on it now that the Gyro works with the SPI flip
+
+3rd board: MCU successfully comes up, this one had no mods prior
+	Added MAX7456 to this board (IMG_9417 - Copy.jpg)
+	Flipped SPI bus on the SPI lines similar to how I did on the gyro
+	(cut traces, use conductive pen)
+	Will test SPI communication (read register on MAX7456)
+
+
+
+Findings so far:
+
+So, board 3 did not respond. (But it does still work, no magic smoke)
+
+Seems I have the reset logic backwards, it's held to ground instead of at 5v. Holding the chip in reset.
+
+	I could connected it to a 5v leg with a resistor and cut the ground connection to fix this, but I think it may be getting close to ordering another set of five boards.
+
+I want to change the 5v and 9v supplies to switching MP9943GQ buck converters first though
