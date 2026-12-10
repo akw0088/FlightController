@@ -5,8 +5,8 @@ C:\Users\awright\Desktop\FlightController\Project\FlightController\Project Outpu
 File Design Information:
 
 Date:       09/12/26
-Time:       18:29
-Revision:   248c6b0d80d97674636be6ea8069cfe9ed28478f
+Time:       20:46
+Revision:   cf59fc1b1f748c11eb74321179055c8237975541
 Variant:    No variations
 Units used: mm
 
@@ -27,10 +27,10 @@ RUSB2      0402WGF5101TCE                    TopLayer    Chip2PinSM127P600-8N   
 RUSB1      0402WGF5101TCE                    TopLayer    Chip2PinSM127P600-8N          7.1683mm     33.7570mm    90       "Res Thick Film 0402 5.1K Ohm 1% 0.063W(1/16W) ±100ppm/C Pad SMD T/R"                                                   
 R10        0402WGF7501TCE                    TopLayer    RES_0402                      47.4980mm    30.4800mm    0        "Res Thick Film 0402 7.5K Ohm 1% 0.063W(1/16W) ±100ppm/°C Pad SMD T/R"                                                  
 R8         0402WGF3902TCE                    TopLayer    RES_0402                      47.4980mm    29.4640mm    180      "Res Thick Film 0402 39K Ohm 1% 0.063W(1/16W) ±100ppm/C Pad SMD T/R"                                                    
-R4         RP0402BRD078K06L                  TopLayer    Chip2PinSM127P600-8N          47.6250mm    26.1308mm    0        "Fixed Resistor, Thin Film, 0.0625W, 8060ohm, 50V, 0.1% +/-Tol, 25ppm/Cel, Surface Mount, 0402"                         
+R4         RP0402BRD078K06L                  TopLayer    Chip2PinSM127P600-8N          47.5466mm    26.0524mm    0        "Fixed Resistor, Thin Film, 0.0625W, 8060ohm, 50V, 0.1% +/-Tol, 25ppm/Cel, Surface Mount, 0402"                         
 C13        CL05B104KB54PNC                   TopLayer    CAP_0402                      41.7830mm    29.7180mm    270      "50V 100nF X7R ?10% 0402 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"                                             
 C2         CL05B104KB54PNC                   TopLayer    CAP_0402                      41.7830mm    26.2890mm    270      "50V 100nF X7R ?10% 0402 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"                                             
-U4         LMR51635YDDCR                     TopLayer    SOT23-6_TI_DDC0006A           44.5770mm    26.9240mm    180      "SIMPLE SWITCHER® synchronous buck converter with 4.3V-to-60V, 3.5A and low quiescent current 6-SOT-23-THIN -40 to 150" 
+U4         LMR51635YDDCR                     TopLayer    SOT23-6_TI_DDC0006A           44.4500mm    26.9240mm    180      "SIMPLE SWITCHER® synchronous buck converter with 4.3V-to-60V, 3.5A and low quiescent current 6-SOT-23-THIN -40 to 150" 
 L1         4.7uH                             TopLayer    IND_XR_XRTC303020D            39.3700mm    26.5430mm    270      "inductance_value: 4.7uH@@accuracy: ±20%@@rated_current: 4.2A@@Saturation current: 4.8A@@dc_resistance:..."             
 L2         4.7uH                             TopLayer    IND_XR_XRTC303020D            39.4970mm    30.0990mm    90       "inductance_value: 4.7uH@@accuracy: ±20%@@rated_current: 4.2A@@Saturation current: 4.8A@@dc_resistance:..."             
 C12        CL21A226MAQNNNE                   TopLayer    CAP_0805                      45.8470mm    34.1630mm    0        "Multilayer Ceramic Capacitor, 22 uF, 25 V, ± 20%, X5R, 0805 [2012 Metric]"                                             

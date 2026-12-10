@@ -3,254 +3,272 @@ G04 Layer_Color=0*
 G04 Board_Origin=3750787|5866141*
 %FSLAX45Y45*%
 %MOMM*%
-%TF.SameCoordinates,53D70A31-9666-4AE6-BE44-CD7B3A688191*%
+%TF.SameCoordinates,B382D4CA-4B74-48F7-8EDA-EBA389ED09A4*%
 %TF.FilePolarity,Positive*%
 %TF.FileFunction,Plated,1,6,PTH,Drill*%
 %TF.Part,Single*%
 G01*
 G75*
 %TA.AperFunction,OtherDrill,Pad Free-50 (28.575mm,39.878mm)*%
-%ADD129C,0.76200*%
-%TA.AperFunction,OtherDrill,Pad Free-54 (36mm,40mm)*%
-%ADD130C,0.76200*%
-%TA.AperFunction,OtherDrill,Pad Free-38 (30.75mm,2.75mm)*%
 %ADD131C,0.76200*%
-%TA.AperFunction,OtherDrill,Pad Free-6 (36mm,42.5mm)*%
+%TA.AperFunction,OtherDrill,Pad Free-54 (36mm,40mm)*%
 %ADD132C,0.76200*%
-%TA.AperFunction,OtherDrill,Pad Free-57 (41.5mm,37.5mm)*%
-%ADD133C,4.00000*%
-%TA.AperFunction,OtherDrill,Pad Free-5 (38.5mm,42.5mm)*%
+%TA.AperFunction,OtherDrill,Pad Free-38 (30.75mm,2.75mm)*%
+%ADD133C,0.76200*%
+%TA.AperFunction,OtherDrill,Pad Free-6 (36mm,42.5mm)*%
 %ADD134C,0.76200*%
-%TA.AperFunction,OtherDrill,Pad Free-55 (38.5mm,40mm)*%
-%ADD135C,0.76200*%
-%TA.AperFunction,OtherDrill,Pad Free-8 (31mm,42.5mm)*%
+%TA.AperFunction,OtherDrill,Pad Free-57 (41.5mm,37.5mm)*%
+%ADD135C,4.00000*%
+%TA.AperFunction,OtherDrill,Pad Free-5 (38.5mm,42.5mm)*%
 %ADD136C,0.76200*%
-%TA.AperFunction,OtherDrill,Pad Free-11 (26mm,42.5mm)*%
+%TA.AperFunction,OtherDrill,Pad Free-55 (38.5mm,40mm)*%
 %ADD137C,0.76200*%
-%TA.AperFunction,OtherDrill,Pad Free-60 (41.5mm,7mm)*%
-%ADD138C,4.00000*%
-%TA.AperFunction,OtherDrill,Pad Free-14 (21mm,42.5mm)*%
+%TA.AperFunction,OtherDrill,Pad Free-8 (31mm,42.5mm)*%
+%ADD138C,0.76200*%
+%TA.AperFunction,OtherDrill,Pad Free-11 (26mm,42.5mm)*%
 %ADD139C,0.76200*%
+%TA.AperFunction,OtherDrill,Pad Free-60 (41.5mm,7mm)*%
+%ADD140C,4.00000*%
+%TA.AperFunction,OtherDrill,Pad Free-14 (21mm,42.5mm)*%
+%ADD141C,0.76200*%
 %TA.AperFunction,OtherDrill,Pad Free-44 (21mm,40mm)*%
-%ADD140C,0.76200*%
+%ADD142C,0.76200*%
 %TA.AperFunction,OtherDrill,Pad Free-59 (11mm,37.5mm)*%
-%ADD141C,4.00000*%
+%ADD143C,4.00000*%
 %TA.AperFunction,OtherDrill,Pad Free-56 (11mm,7mm)*%
-%ADD142C,4.00000*%
+%ADD144C,4.00000*%
 %TA.AperFunction,ComponentDrill*%
-%ADD143O,1.80000X0.60000*%
-%ADD144O,1.40000X0.60000*%
+%ADD145O,1.80000X0.60000*%
+%ADD146O,1.40000X0.60000*%
 %TA.AperFunction,OtherDrill,Pad Free-43 (18.5mm,40mm)*%
-%ADD145C,0.76200*%
-%TA.AperFunction,OtherDrill,Pad Free-13 (16.256mm,40.005mm)*%
-%ADD146C,0.76200*%
-%TA.AperFunction,OtherDrill,Pad Free-9 (28.5mm,42.5mm)*%
 %ADD147C,0.76200*%
-%TA.AperFunction,OtherDrill,Pad Free-15 (18.5mm,42.5mm)*%
+%TA.AperFunction,OtherDrill,Pad Free-13 (16.256mm,40.005mm)*%
 %ADD148C,0.76200*%
-%TA.AperFunction,OtherDrill,Pad Free-7 (33.5mm,42.408mm)*%
+%TA.AperFunction,OtherDrill,Pad Free-9 (28.5mm,42.5mm)*%
 %ADD149C,0.76200*%
-%TA.AperFunction,OtherDrill,Pad Free-51 (31mm,40mm)*%
+%TA.AperFunction,OtherDrill,Pad Free-15 (18.5mm,42.5mm)*%
 %ADD150C,0.76200*%
-%TA.AperFunction,OtherDrill,Pad Free-16 (16.256mm,42.545mm)*%
+%TA.AperFunction,OtherDrill,Pad Free-7 (33.5mm,42.408mm)*%
 %ADD151C,0.76200*%
-%TA.AperFunction,OtherDrill,Pad Free-53 (33.5mm,40mm)*%
+%TA.AperFunction,OtherDrill,Pad Free-51 (31mm,40mm)*%
 %ADD152C,0.76200*%
-%TA.AperFunction,OtherDrill,Pad Free-10 (23.5mm,42.5mm)*%
+%TA.AperFunction,OtherDrill,Pad Free-16 (16.256mm,42.545mm)*%
 %ADD153C,0.76200*%
-%TA.AperFunction,OtherDrill,Pad Free-35 (26mm,2.75mm)*%
+%TA.AperFunction,OtherDrill,Pad Free-53 (33.5mm,40mm)*%
 %ADD154C,0.76200*%
-%TA.AperFunction,OtherDrill,Pad Free-32 (41mm,2.75mm)*%
+%TA.AperFunction,OtherDrill,Pad Free-10 (23.5mm,42.5mm)*%
 %ADD155C,0.76200*%
-%TA.AperFunction,OtherDrill,Pad Free-34 (18.5mm,2.75mm)*%
+%TA.AperFunction,OtherDrill,Pad Free-35 (26mm,2.75mm)*%
 %ADD156C,0.76200*%
-%TA.AperFunction,OtherDrill,Pad Free-41 (36mm,2.75mm)*%
+%TA.AperFunction,OtherDrill,Pad Free-32 (41mm,2.75mm)*%
 %ADD157C,0.76200*%
-%TA.AperFunction,OtherDrill,Pad Free-67 (4.902mm,9.246mm)*%
-%ADD158C,0.99101*%
-%TA.AperFunction,OtherDrill,Pad Free-46 (23.5mm,40mm)*%
+%TA.AperFunction,OtherDrill,Pad Free-34 (18.5mm,2.75mm)*%
+%ADD158C,0.76200*%
+%TA.AperFunction,OtherDrill,Pad Free-41 (36mm,2.75mm)*%
 %ADD159C,0.76200*%
-%TA.AperFunction,OtherDrill,Pad Free-17 (13.716mm,42.418mm)*%
-%ADD160C,0.76200*%
-%TA.AperFunction,OtherDrill,Pad Free-37 (28.5mm,2.75mm)*%
+%TA.AperFunction,OtherDrill,Pad Free-67 (4.902mm,9.246mm)*%
+%ADD160C,0.99101*%
+%TA.AperFunction,OtherDrill,Pad Free-46 (23.5mm,40mm)*%
 %ADD161C,0.76200*%
-%TA.AperFunction,OtherDrill,Pad Free-31 (16mm,2.75mm)*%
+%TA.AperFunction,OtherDrill,Pad Free-17 (13.716mm,42.418mm)*%
 %ADD162C,0.76200*%
-%TA.AperFunction,OtherDrill,Pad Free-12 (13.716mm,40.132mm)*%
+%TA.AperFunction,OtherDrill,Pad Free-37 (28.5mm,2.75mm)*%
 %ADD163C,0.76200*%
-%TA.AperFunction,OtherDrill,Pad Free-36 (13.5mm,2.75mm)*%
+%TA.AperFunction,OtherDrill,Pad Free-31 (16mm,2.75mm)*%
 %ADD164C,0.76200*%
-%TA.AperFunction,OtherDrill,Pad Free-67 (2.87mm,9.246mm)*%
-%ADD165C,0.99101*%
-%TA.AperFunction,OtherDrill,Pad Free-39 (33.5mm,2.75mm)*%
+%TA.AperFunction,OtherDrill,Pad Free-12 (13.716mm,40.132mm)*%
+%ADD165C,0.76200*%
+%TA.AperFunction,OtherDrill,Pad Free-36 (13.5mm,2.75mm)*%
 %ADD166C,0.76200*%
-%TA.AperFunction,OtherDrill,Pad Free-40 (23.5mm,2.75mm)*%
-%ADD167C,0.76200*%
-%TA.AperFunction,OtherDrill,Pad Free-33 (21mm,2.75mm)*%
+%TA.AperFunction,OtherDrill,Pad Free-67 (2.87mm,9.246mm)*%
+%ADD167C,0.99101*%
+%TA.AperFunction,OtherDrill,Pad Free-39 (33.5mm,2.75mm)*%
 %ADD168C,0.76200*%
-%TA.AperFunction,OtherDrill,Pad Free-42 (38.5mm,2.75mm)*%
+%TA.AperFunction,OtherDrill,Pad Free-40 (23.5mm,2.75mm)*%
 %ADD169C,0.76200*%
-%TA.AperFunction,OtherDrill,Pad Free-48 (26mm,40mm)*%
+%TA.AperFunction,OtherDrill,Pad Free-33 (21mm,2.75mm)*%
 %ADD170C,0.76200*%
+%TA.AperFunction,OtherDrill,Pad Free-42 (38.5mm,2.75mm)*%
+%ADD171C,0.76200*%
+%TA.AperFunction,OtherDrill,Pad Free-48 (26mm,40mm)*%
+%ADD172C,0.76200*%
 %TA.AperFunction,OtherDrill,Pad Free-67 (3.886mm,4.166mm)*%
-%ADD171C,0.99101*%
+%ADD173C,0.99101*%
 %TA.AperFunction,ViaDrill,NotFilled*%
-%ADD172C,0.71120*%
-D129*
+%ADD174C,0.71120*%
+D131*
 X2857500Y3987800D02*
 D03*
-D130*
+D132*
 X3600001Y4000002D02*
 D03*
-D131*
+D133*
 X3074998Y275000D02*
 D03*
-D132*
+D134*
 X3599996Y4249999D02*
 D03*
-D133*
+D135*
 X4150003Y3750000D02*
 D03*
-D134*
+D136*
 X3850000Y4250000D02*
 D03*
-D135*
+D137*
 X3849998Y4000002D02*
 D03*
-D136*
+D138*
 X3099997Y4249994D02*
 D03*
-D137*
+D139*
 X2599998D02*
 D03*
-D138*
+D140*
 X4150003Y699998D02*
 D03*
-D139*
+D141*
 X2099999Y4249994D02*
 D03*
-D140*
+D142*
 Y4000002D02*
 D03*
-D141*
+D143*
 X1100001Y3750000D02*
 D03*
-D142*
+D144*
 Y699998D02*
 D03*
-D143*
+D145*
 X126300Y3467300D02*
 D03*
 Y2603300D02*
 D03*
-D144*
+D146*
 X526300Y3467300D02*
 D03*
 Y2603300D02*
 D03*
-D145*
+D147*
 X1850002Y4000002D02*
 D03*
-D146*
+D148*
 X1625600Y4000500D02*
 D03*
-D147*
+D149*
 X2850000Y4249994D02*
 D03*
-D148*
+D150*
 X1849997Y4249999D02*
 D03*
-D149*
+D151*
 X3349994Y4240799D02*
 D03*
-D150*
+D152*
 X3100002Y4000002D02*
 D03*
-D151*
+D153*
 X1625600Y4254500D02*
 D03*
-D152*
+D154*
 X3349999Y4000002D02*
 D03*
-D153*
+D155*
 X2349996Y4249999D02*
 D03*
-D154*
+D156*
 X2600003Y275000D02*
 D03*
-D155*
+D157*
 X4100000Y275000D02*
 D03*
-D156*
+D158*
 X1850002Y275000D02*
 D03*
-D157*
+D159*
 X3600000Y275000D02*
 D03*
-D158*
+D160*
 X490220Y924560D02*
 D03*
-D159*
+D161*
 X2350001Y4000002D02*
 D03*
-D160*
+D162*
 X1371600Y4241800D02*
 D03*
-D161*
+D163*
 X2850000Y275000D02*
 D03*
-D162*
+D164*
 X1600000D02*
 D03*
-D163*
+D165*
 X1371600Y4013200D02*
 D03*
-D164*
+D166*
 X1350003Y275000D02*
 D03*
-D165*
+D167*
 X287020Y924560D02*
 D03*
-D166*
+D168*
 X3349999Y275000D02*
 D03*
-D167*
+D169*
 X2350001D02*
 D03*
-D168*
+D170*
 X2099999D02*
 D03*
-D169*
+D171*
 X3850000Y275000D02*
 D03*
-D170*
+D172*
 X2599998Y4000002D02*
 D03*
-D171*
+D173*
 X388620Y416560D02*
 D03*
-D172*
+D174*
+X4432300Y2006600D02*
+D03*
+X4239500Y2006796D02*
+D03*
+X4432300Y1828800D02*
+D03*
+X4244742Y1829869D02*
+D03*
+X4597701Y1363477D02*
+D03*
+X4622800Y1714500D02*
+D03*
+X4591137Y1540355D02*
+D03*
+X4633017Y1896160D02*
+D03*
+X4304644Y1497526D02*
+D03*
+X4381419Y2223109D02*
+D03*
+X381000Y1104900D02*
+D03*
+X559569Y1206206D02*
+D03*
+X1511300Y2852263D02*
+D03*
+X1391263Y3209741D02*
+D03*
+X4841798Y2278795D02*
+D03*
+X5029200Y2324100D02*
+D03*
 X3898900Y1384827D02*
-D03*
-X5113399Y2474401D02*
-D03*
-X4381500Y2222500D02*
 D03*
 X876300Y4191000D02*
 D03*
 X1188703Y4113649D02*
 D03*
 X1095929Y4282661D02*
-D03*
-X4511307Y1375562D02*
-D03*
-X4627316Y1894466D02*
-D03*
-X4562611Y1549342D02*
-D03*
-X4572887Y1726043D02*
-D03*
-X4309584Y1500005D02*
 D03*
 X4839762Y1033359D02*
 D03*
@@ -290,12 +308,6 @@ X2976438Y1902389D02*
 D03*
 X1761666Y2435630D02*
 D03*
-X4172652Y1896344D02*
-D03*
-X4268295Y2045278D02*
-D03*
-X4871600Y2286000D02*
-D03*
 X4508500Y1181100D02*
 D03*
 X3155751Y3146167D02*
@@ -305,8 +317,6 @@ D03*
 X1389500Y2650000D02*
 D03*
 X2349907Y1880690D02*
-D03*
-X4342682Y1694209D02*
 D03*
 X3784600Y508000D02*
 D03*
@@ -328,15 +338,11 @@ X2183742Y3205719D02*
 D03*
 X1250000Y3375000D02*
 D03*
-X1403600Y3193904D02*
-D03*
 X1025002Y1724998D02*
 D03*
 X533400Y1955800D02*
 D03*
 X353756Y2374650D02*
-D03*
-X559569Y1206206D02*
 D03*
 X2408817Y3116059D02*
 D03*
@@ -347,8 +353,6 @@ D03*
 X2044700Y2832100D02*
 D03*
 X2190696Y2932170D02*
-D03*
-X4381500Y1866900D02*
 D03*
 X4971402Y1346200D02*
 D03*
@@ -394,15 +398,11 @@ X1788398Y3714054D02*
 D03*
 X1741305Y1680222D02*
 D03*
-X1511300Y2870200D02*
-D03*
 X672254Y1676964D02*
 D03*
 X4445295Y287069D02*
 D03*
 X1552407Y2519770D02*
-D03*
-X393700Y1079500D02*
 D03*
 X2858894Y538404D02*
 D03*
@@ -438,5 +438,5 @@ X3125000Y3350000D02*
 D03*
 X1714500Y3365500D02*
 D03*
-%TF.MD5,9b925bce10787f885e84cfb0b766e6cb*%
+%TF.MD5,a846d43356f4cdaa9cb717746af52d4e*%
 M02*

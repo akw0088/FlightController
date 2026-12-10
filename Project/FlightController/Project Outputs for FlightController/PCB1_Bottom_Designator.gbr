@@ -3,7 +3,7 @@ G04 Layer_Color=32896*
 G04 Board_Origin=3750787|5866141*
 %FSLAX45Y45*%
 %MOMM*%
-%TF.SameCoordinates,53D70A31-9666-4AE6-BE44-CD7B3A688191*%
+%TF.SameCoordinates,B382D4CA-4B74-48F7-8EDA-EBA389ED09A4*%
 %TF.FilePolarity,Positive*%
 %TF.FileFunction,Other,Bottom_Designator*%
 %TF.Part,Single*%
@@ -704,5 +704,5 @@ X2732963D01*
 Y677109D01*
 D02*
 G37*
-%TF.MD5,8fc94aeebd14346e5a4af742a02dfac3*%
+%TF.MD5,1fe062420c4427ef2cf8cbceffa43334*%
 M02*
