@@ -1,10 +1,11 @@
 Output: Generates pick and place files
 Type  : Pick Place
-From  : PCB Document [PCB1.PcbDoc]
+From  : Variant [[No Variations]] of Project [FlightController.PrjPcb]
    Generated File[Pick Place for PCB1.txt]
+   Generated File[Pick Place for PCB1.csv]
 
 
-Files Generated   : 1
+Files Generated   : 2
 Documents Printed : 0
 
-Finished Output Generation At 10:18:58 PM On 5/3/2023
+Finished Output Generation At 6:29:49 PM On 12/9/2026
