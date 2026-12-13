@@ -1,0 +1,13 @@
+Removed Pin From Net: NetName=SPI1_SDO Pin=U2-1
+Removed Pin From Net: NetName=SPI1_SDI Pin=U2-14
+Removed Pin From Net: NetName=SPI1_SDI Pin=U3-3
+Removed Pin From Net: NetName=SPI1_SDO Pin=U3-5
+Removed Pin From Net: NetName=SPI2_SDI Pin=U8-9
+Removed Pin From Net: NetName=SPI2_SDO Pin=U8-11
+Added Pin To Net: NetName=SPI1_SDI Pin=U2-1
+Added Pin To Net: NetName=SPI1_SDO Pin=U2-14
+Added Pin To Net: NetName=SPI1_SDO Pin=U3-3
+Added Pin To Net: NetName=SPI1_SDI Pin=U3-5
+Added Pin To Net: NetName=SPI2_SDO Pin=U8-9
+Added Pin To Net: NetName=SPI2_SDI Pin=U8-11
+Add Pin To Net: Unknown Pin: Pin U8-29

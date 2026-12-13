@@ -2,17 +2,25 @@
 FileName = PCB1.GBR
 AutoAperture = True
 *************************************************************
-Generating : Bottom Overlay
-      File : PCB1.GBO
+Generating : Int1 (GND)
+      File : PCB1.GP1
 
-    Adding Layer      : Bottom Overlay
+    Adding Layer      : Int1 (GND)
+
+    Adding Layer      : Multi-Layer
 
 
 Used DCodes :
-    D11
-    D14
-    D15
-    D127
+    D74
+    D91
+    D92
+    D93
+    D94
+    D95
+    D96
+    D97
+    D98
+    D99
 *************************************************************
 
 *************************************************************
@@ -69,22 +77,6 @@ Used DCodes :
 *************************************************************
 
 *************************************************************
-Generating : Top Overlay
-      File : PCB1.GTO
-
-    Adding Layer      : Top Overlay
-
-
-Used DCodes :
-    D10
-    D11
-    D12
-    D13
-    D14
-    D15
-*************************************************************
-
-*************************************************************
 Generating : Int2 (Sign)
       File : PCB1.G1
 
@@ -105,56 +97,26 @@ Used DCodes :
 *************************************************************
 
 *************************************************************
-Generating : Top Solder
-      File : PCB1.GTS
+Generating : Bottom Solder
+      File : PCB1.GBS
 
-    Adding Layer      : Top Solder
+    Adding Layer      : Bottom Solder
 
-    Adding Layer      : Top Layer
+    Adding Layer      : Bottom Layer
 
     Adding Layer      : Multi-Layer
 
 
 Used DCodes :
-    D26
-    D27
-    D28
-    D31
-    D32
-    D37
-    D39
-    D40
-    D43
     D46
-    D47
-    D48
-    D49
-    D54
     D55
     D56
     D57
     D58
-    D59
-    D60
-    D61
     D62
-    D63
     D64
     D65
-    D66
-    D67
-    D68
-    D69
-    D70
-    D71
-    D72
-    D73
     D74
-    D75
-    D76
-    D77
-    D78
-    D79
     D80
     D81
     D82
@@ -162,153 +124,21 @@ Used DCodes :
     D84
     D85
     D86
-*************************************************************
-
-*************************************************************
-Generating : Int1 (GND)
-      File : PCB1.GP1
-
-    Adding Layer      : Int1 (GND)
-
-    Adding Layer      : Multi-Layer
-
-
-Used DCodes :
-    D74
-    D91
-    D92
-    D93
-    D94
-    D95
-    D96
-    D97
-    D98
-    D99
-*************************************************************
-
-*************************************************************
-Generating : Bottom Layer
-      File : PCB1.GBL
-
-    Adding Layer      : Bottom Layer
-
-    Adding Layer      : Multi-Layer
-
-
-Used DCodes :
-    D13
-    D16
-    D17
-    D21
-    D23
-    D24
-    D25
-    D42
-    D44
-    D46
-    D82
-    D83
-    D84
-    D87
-    D88
-    D89
-    D90
-    D101
-    D102
-    D103
-    D104
-    D105
-    D106
-    D107
-    D108
     D109
     D110
     D111
-    D112
     D113
-    D114
-    D115
     D116
-*************************************************************
-
-*************************************************************
-Generating : Int4 (PWR)
-      File : PCB1.GP2
-
-    Adding Layer      : Int4 (PWR)
-
-    Adding Layer      : Multi-Layer
-
-
-Used DCodes :
-    D74
-    D91
-    D92
-    D94
-    D95
-    D96
-    D97
-    D98
-    D99
-    D100
-*************************************************************
-
-*************************************************************
-Generating : Int3 (Sign)
-      File : PCB1.G2
-
-    Adding Layer      : Int3 (Sign)
-
-    Adding Layer      : Multi-Layer
-
-
-Used DCodes :
-    D13
-    D82
-    D83
-    D84
-    D87
-    D88
-    D89
-    D90
-*************************************************************
-
-*************************************************************
-Generating : Bottom Paste
-      File : PCB1.GBP
-
-    Adding Layer      : Bottom Paste
-
-    Adding Layer      : Bottom Layer
-
-    Adding Layer      : Multi-Layer
-
-
-Used DCodes :
-    D16
-    D17
-    D21
-    D23
-    D24
-    D25
-    D42
-    D44
-    D46
-    D102
-    D103
-    D104
-    D105
-    D106
-    D107
-    D108
-    D109
-    D110
-    D111
-    D112
-    D113
-    D114
-    D115
-    D116
+    D117
+    D118
+    D119
+    D120
+    D121
+    D122
+    D123
+    D124
+    D125
+    D126
 *************************************************************
 
 *************************************************************
@@ -371,10 +201,10 @@ Used DCodes :
 *************************************************************
 
 *************************************************************
-Generating : Bottom Solder
-      File : PCB1.GBS
+Generating : Bottom Paste
+      File : PCB1.GBP
 
-    Adding Layer      : Bottom Solder
+    Adding Layer      : Bottom Paste
 
     Adding Layer      : Bottom Layer
 
@@ -382,15 +212,200 @@ Generating : Bottom Solder
 
 
 Used DCodes :
+    D16
+    D17
+    D18
+    D19
+    D23
+    D25
+    D26
+    D44
     D46
+    D102
+    D103
+    D104
+    D105
+    D106
+    D107
+    D108
+    D109
+    D110
+    D111
+    D112
+    D113
+    D114
+    D115
+    D116
+*************************************************************
+
+*************************************************************
+Generating : Int3 (Sign)
+      File : PCB1.G2
+
+    Adding Layer      : Int3 (Sign)
+
+    Adding Layer      : Multi-Layer
+
+
+Used DCodes :
+    D13
+    D82
+    D83
+    D84
+    D87
+    D88
+    D89
+    D90
+*************************************************************
+
+*************************************************************
+Generating : Int4 (PWR)
+      File : PCB1.GP2
+
+    Adding Layer      : Int4 (PWR)
+
+    Adding Layer      : Multi-Layer
+
+
+Used DCodes :
+    D74
+    D91
+    D92
+    D94
+    D95
+    D96
+    D97
+    D98
+    D99
+    D100
+*************************************************************
+
+*************************************************************
+Generating : Bottom Layer
+      File : PCB1.GBL
+
+    Adding Layer      : Bottom Layer
+
+    Adding Layer      : Multi-Layer
+
+
+Used DCodes :
+    D13
+    D16
+    D17
+    D18
+    D19
+    D23
+    D25
+    D26
+    D44
+    D46
+    D82
+    D83
+    D84
+    D87
+    D88
+    D89
+    D90
+    D101
+    D102
+    D103
+    D104
+    D105
+    D106
+    D107
+    D108
+    D109
+    D110
+    D111
+    D112
+    D113
+    D114
+    D115
+    D116
+*************************************************************
+
+*************************************************************
+Generating : Top Overlay
+      File : PCB1.GTO
+
+    Adding Layer      : Top Overlay
+
+
+Used DCodes :
+    D10
+    D11
+    D12
+    D13
+    D14
+    D15
+*************************************************************
+
+*************************************************************
+Generating : Bottom Overlay
+      File : PCB1.GBO
+
+    Adding Layer      : Bottom Overlay
+
+
+Used DCodes :
+    D11
+    D14
+    D15
+    D127
+*************************************************************
+
+*************************************************************
+Generating : Top Solder
+      File : PCB1.GTS
+
+    Adding Layer      : Top Solder
+
+    Adding Layer      : Top Layer
+
+    Adding Layer      : Multi-Layer
+
+
+Used DCodes :
+    D27
+    D28
+    D29
+    D32
+    D33
+    D38
+    D40
+    D41
+    D43
+    D46
+    D47
+    D48
+    D49
+    D54
     D55
     D56
+    D57
+    D58
+    D59
     D60
+    D61
     D62
     D63
     D64
+    D65
+    D66
+    D67
+    D68
+    D69
+    D70
+    D71
+    D72
     D73
     D74
+    D75
+    D76
+    D77
+    D78
+    D79
     D80
     D81
     D82
@@ -398,21 +413,6 @@ Used DCodes :
     D84
     D85
     D86
-    D103
-    D104
-    D105
-    D113
-    D116
-    D117
-    D118
-    D119
-    D120
-    D121
-    D122
-    D123
-    D124
-    D125
-    D126
 *************************************************************
 
 *************************************************************

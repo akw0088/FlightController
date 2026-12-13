@@ -1,0 +1,150 @@
+Removed Pin From Net: NetName=5V Pin=C0.1uf_6-1
+Removed Pin From Net: NetName=5V Pin=C0.1uf_7-1
+Removed Pin From Net: NetName=5V Pin=C0.1uf_8-1
+Removed Pin From Net: NetName=VDD Pin=C100uf_4-1
+Removed Pin From Net: NetName=GND Pin=C100uf_4-2
+Removed Pin From Net: NetName=5V Pin=D1-1
+Removed Pin From Net: NetName=5V_USB Pin=D1-2
+Removed Pin From Net: NetName=GND Pin=U6-1
+Removed Pin From Net: NetName=VDD Pin=U6-2
+Removed Pin From Net: NetName=VDD Pin=U6-4
+Removed Pin From Net: NetName=5V Pin=U8-3
+Removed Pin From Net: NetName=5V Pin=U8-21
+Removed Pin From Net: NetName=5V Pin=U8-24
+Removed Member From Class: ClassName=FlightController Member=C100uf_4
+Removed Member From Class: ClassName=FlightController Member=D1
+Change Component Footprint: Designator=U6 Old Footprint=SOT-223_L New Footprint=FP-DBV0005A-MFG
+Change Component Comment : Designator=U6 Old Comment=LD1117S33TR New Comment=TLV75733PDBVR
+Change Managed Component Library Link : Designator=U6 Old VaultGUID=B7D15EC3-160A-466F-A46C-7801FE6295A7 New VaultGUID=1277FCA3-1105-4022-A5FC-744C3BB1DE46 Old ItemGUID=D06A7811-FD98-4E2B-AEF1-2CCCEBFA7F2E New ItemGUID=4e08fbbc-e218-4033-b0b2-033b5db6797b Old RevisionGUID=17BC8CDD-C9B8-4E5D-BFC7-D7023DBFD9F1 New RevisionGUID=d9929f96-6d92-4994-be8d-308d7eefe6a9
+Change component parameters: Designator = "U6" ("U6"); Footprint = "SOT-223_L"; UniqueID = "\YAOCWPFI" ("\YAOCWPFI")
+Change component parameters (AddParameter): Name = "Case/Package"; Value = "SOT-23"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Dropout Voltage"; Value = "1.35V"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Frequency"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Max Operating Temperature"; Value = "125°C"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Max Power Dissipation"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Max Supply Voltage"; Value = "5.5V"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Min Operating Temperature"; Value = "-40°C"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Min Supply Voltage"; Value = "1.45V"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Mounting Technology"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Nominal Supply Current"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Output Current"; Value = "1A"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Output Voltage"; Value = "3.3V"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Pins"; Value = "5"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "RoHS Compliant"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=C1uF_100(CAP_0402)
+Add component (AddParameter): Name = "Capacitor Type"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Case/Package"; Value = "0402"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Max Operating Temperature"; Value = "85°C"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Min Operating Temperature"; Value = "-55°C"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Mounting Technology"; Value = "Surface Mount"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Pins"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Ripple Current"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Ripple Current (AC)"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "RoHS Compliant"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Tolerance"; Value = "10%"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "1µF"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Voltage Rating"; Value = "25V"; VariantName = "[No Variations]"
+Added Component: Designator=C2.2uF_4(CAPC0402(1005)60_L)
+Add component (AddParameter): Name = "Capacitor Type"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Case/Package"; Value = "0402"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Max Operating Temperature"; Value = "85°C"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Min Operating Temperature"; Value = "-55°C"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Mounting Technology"; Value = "SMT"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Pins"; Value = "2"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Ripple Current"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Ripple Current (AC)"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "RoHS Compliant"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Tolerance"; Value = "10%"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "2.2µF"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Voltage Rating"; Value = "10V"; VariantName = "[No Variations]"
+Added Component: Designator=C10uF_102(CAP_0402)
+Add component (AddParameter): Name = "Capacitor Type"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Case/Package"; Value = "0402"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Max Operating Temperature"; Value = "85°C"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Min Operating Temperature"; Value = "-55°C"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Mounting Technology"; Value = "Surface Mount"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Pins"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Ripple Current"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Ripple Current (AC)"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "RoHS Compliant"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Tolerance"; Value = "10%"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "1µF"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Voltage Rating"; Value = "25V"; VariantName = "[No Variations]"
+Added Component: Designator=R10k_100(Chip2PinSM127P600-8N)
+Add component (AddParameter): Name = "Case/Package"; Value = "0402"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Max Operating Temperature"; Value = "155°C"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Min Operating Temperature"; Value = "-55°C"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Mounting Technology"; Value = "Surface Mount"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Pins"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Power"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "RoHS Compliant"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Tolerance"; Value = "1%"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "10k"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Voltage Rating"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=R33k_100(Chip2PinSM127P600-8N)
+Add component (AddParameter): Name = "Case/Package"; Value = "0402"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Max Operating Temperature"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Min Operating Temperature"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Mounting Technology"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Pins"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Power"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "RoHS Compliant"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Tolerance"; Value = "1%"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "33k"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Voltage Rating"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=U101(SOT583_TI_DRL0008A)
+Add component (AddParameter): Name = "Case/Package"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Dropout Voltage"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Frequency"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Max Operating Temperature"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Max Power Dissipation"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Max Supply Voltage"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Min Operating Temperature"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Min Supply Voltage"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Mounting Technology"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Nominal Supply Current"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Output Current"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Output Voltage"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Pins"; Value = "8"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "RoHS Compliant"; Value = ""; VariantName = "[No Variations]"
+Added Pin To Net: NetName=5V Pin=C1uF_100-1
+Added Pin To Net: NetName=GND Pin=C1uF_100-2
+Added Pin To Net: NetName=VDD Pin=C2.2uF_4-1
+Added Pin To Net: NetName=GND Pin=C2.2uF_4-2
+Added Pin To Net: NetName=5V_USB Pin=C10uF_102-1
+Added Pin To Net: NetName=GND Pin=C10uF_102-2
+Added Pin To Net: NetName=GND Pin=R10k_100-2
+Added Pin To Net: NetName=5V Pin=R33k_100-1
+Added Pin To Net: NetName=GND Pin=U6-2
+Added Pin To Net: NetName=VDD Pin=U6-5
+Add Pin To Net: Unknown Pin: Pin U8-29
+Added Pin To Net: NetName=GND Pin=U101-1
+Added Pin To Net: NetName=5V Pin=U101-3
+Added Pin To Net: NetName=5V Pin=U101-5
+Added Pin To Net: NetName=5V_USB Pin=U101-6
+Change Net Name : Old Net Name=USB_DATA2_N2 New Net Name=USB_DATA3_N
+Change Net Name : Old Net Name=USB_DATA2_P2 New Net Name=USB_DATA3_P
+Added Pin To Net: NetName=5V_SYS Pin=C0.1uf_6-1
+Added Pin To Net: NetName=5V_SYS Pin=C0.1uf_7-1
+Added Pin To Net: NetName=5V_SYS Pin=C0.1uf_8-1
+Added Pin To Net: NetName=5V_SYS Pin=C10uf_4-1
+Added Pin To Net: NetName=5V_SYS Pin=U6-1
+Added Pin To Net: NetName=5V_SYS Pin=U6-3
+Added Pin To Net: NetName=5V_SYS Pin=U8-3
+Added Pin To Net: NetName=5V_SYS Pin=U8-21
+Added Pin To Net: NetName=5V_SYS Pin=U8-24
+Added Pin To Net: NetName=5V_SYS Pin=U101-2
+Added Pin To Net: NetName=5V_SYS Pin=U101-7
+Added Net: Name=5V_SYS
+Added Pin To Net: NetName=NetR10k_100_1 Pin=R10k_100-1
+Added Pin To Net: NetName=NetR10k_100_1 Pin=R33k_100-2
+Added Pin To Net: NetName=NetR10k_100_1 Pin=U101-4
+Added Net: Name=NetR10k_100_1
+Added Differential Pair: Name=USB_DATA3
+Added Member To Class: ClassName=FlightController Member=Component C1uF_100 CL05A105KA5NQNC
+Added Member To Class: ClassName=FlightController Member=Component C2.2uF_4 Capacitor 2,2µF +/-20% 10V 0402
+Added Member To Class: ClassName=FlightController Member=Component C10uF_102 CL05A105KA5NQNC
+Added Member To Class: ClassName=FlightController Member=Component J1 217179-0001
+Added Member To Class: ClassName=FlightController Member=Component R10k_100 0402WGF1002TCE
+Added Member To Class: ClassName=FlightController Member=Component R33k_100 0402WGF3302TCE
+Added Member To Class: ClassName=FlightController Member=Component U101 TPS2116DRLR

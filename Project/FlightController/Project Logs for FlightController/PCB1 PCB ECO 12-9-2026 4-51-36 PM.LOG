@@ -1,0 +1,15 @@
+Change Component Footprint: Designator=R100K_VBAT Old Footprint=RESC1609X50X30NL8T20 New Footprint=RESC1608X55X25ML10T15
+Change Component Comment : Designator=R100K_VBAT Old Comment=100K New Comment=Resistor 100k +/-1% 0603 100 mW
+Change Managed Component Library Link : Designator=R100K_VBAT Old VaultGUID=B7D15EC3-160A-466F-A46C-7801FE6295A7 New VaultGUID=1277FCA3-1105-4022-A5FC-744C3BB1DE46 Old ItemGUID=1DB640A7-01FA-40C0-9C6B-F8AB2FC9493E New ItemGUID=BBAF4409-6A75-47B6-A8FB-963A22C2D42D Old RevisionGUID=CD1C2C1B-133A-4F07-A6D2-1D76A18A9CF7 New RevisionGUID=D81F8BC7-CF25-42FB-AD38-C095BA48CB5E
+Change component parameters: Designator = "R100K_VBAT" ("R100K_VBAT"); Footprint = "RESC1609X50X30NL8T20"; UniqueID = "\OPUYKZXF" ("\OPUYKZXF")
+Change component parameters (AddParameter): Name = "Case/Package"; Value = "0603"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Max Operating Temperature"; Value = "155°C"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Min Operating Temperature"; Value = "-55°C"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Mounting Technology"; Value = "SM"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Pins"; Value = "2"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Power"; Value = "100mW"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "RoHS Compliant"; Value = "True"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Tolerance"; Value = "1%"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = "100k"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Voltage Rating"; Value = "50V"; VariantName = "[No Variations]"
+Add Pin To Net: Unknown Pin: Pin U8-29

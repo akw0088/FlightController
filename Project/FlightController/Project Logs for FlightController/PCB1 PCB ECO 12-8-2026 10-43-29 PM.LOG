@@ -1,0 +1,6 @@
+Add Pin To Net: Unknown Pin: Pin U8-29
+Change Net Name : Old Net Name=NetJ1_A7 New Net Name=USB_DATA2_N
+Change Net Name : Old Net Name=NetR22_1_1 New Net Name=USB_DATA2_P2
+Change Net Name : Old Net Name=USB_DATA2_N New Net Name=USB_DATA2_N2
+Add Differential Pair: Number of nets in differential pair USB_DATA2_N2 is 1 instead of 2
+Add Differential Pair: Number of nets in differential pair USB_DATA2_P2 is 1 instead of 2

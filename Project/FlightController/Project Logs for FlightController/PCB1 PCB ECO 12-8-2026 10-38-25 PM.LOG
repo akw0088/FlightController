@@ -1,0 +1,7 @@
+Change Component Designator: OldDesignator=J? NewDesignator=J1
+Added Pin To Net: NetName=5V_USB Pin=J1-A4-B9
+Added Pin To Net: NetName=5V_USB Pin=J1-B4-A9
+Added Pin To Net: NetName=5V_USB Pin=R4.7K_1-1
+Add Pin To Net: Unknown Pin: Pin U8-29
+Change Net Name : Old Net Name=NetJ?_A5 New Net Name=NetJ1_A5
+Change Net Name : Old Net Name=NetJ?_B5 New Net Name=NetJ1_B5

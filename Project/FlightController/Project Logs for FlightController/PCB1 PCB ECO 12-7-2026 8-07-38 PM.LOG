@@ -1,0 +1,12 @@
+Removed Pin From Net: NetName=5V Pin=C501-1
+Removed Pin From Net: NetName=5V Pin=C502-1
+Removed Pin From Net: NetName=5V Pin=L2-2
+Removed Pin From Net: NetName=5V Pin=R500-1
+Change Component Designator: OldDesignator=C100nF_301 NewDesignator=C100nF_600
+Added Pin To Net: NetName=9V Pin=C501-1
+Added Pin To Net: NetName=9V Pin=C502-1
+Added Pin To Net: NetName=9V Pin=L2-2
+Added Pin To Net: NetName=9V Pin=R500-1
+Add Pin To Net: Unknown Pin: Pin U8-29
+Change Net Name : Old Net Name=NetC100nF_301_1 New Net Name=NetC100nF_600_1
+Change Net Name : Old Net Name=NetC100nF_301_2 New Net Name=NetC100nF_600_2

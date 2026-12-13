@@ -1,0 +1,5 @@
+Removed Pin From Net: NetName=UART6_RX Pin=U7-37
+Removed Pin From Net: NetName=UART6_TX Pin=U7-38
+Added Pin To Net: NetName=UART6_TX Pin=U7-37
+Added Pin To Net: NetName=UART6_RX Pin=U7-38
+Add Pin To Net: Unknown Pin: Pin U8-29

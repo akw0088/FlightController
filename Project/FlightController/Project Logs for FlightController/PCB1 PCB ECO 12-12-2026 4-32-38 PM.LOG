@@ -1,0 +1,63 @@
+Removed Member From Class: ClassName=FlightController Member=R100
+Removed Member From Class: ClassName=FlightController Member=R1000
+Removed Member From Class: ClassName=FlightController Member=R2000
+Change Component Designator: OldDesignator=1 NewDesignator=D2
+Change Component Designator: OldDesignator=2 NewDesignator=D3
+Change Component Designator: OldDesignator=3 NewDesignator=D4
+Change Component Designator: OldDesignator=C2 NewDesignator=C4
+Change Component Designator: OldDesignator=C3 NewDesignator=C5
+Change Component Designator: OldDesignator=C4 NewDesignator=C6
+Change Component Designator: OldDesignator=C5 NewDesignator=C2
+Change Component Designator: OldDesignator=C6 NewDesignator=C7
+Change Component Designator: OldDesignator=C7 NewDesignator=C8
+Change Component Designator: OldDesignator=C8 NewDesignator=C9
+Change Component Designator: OldDesignator=C9 NewDesignator=C10
+Change Component Designator: OldDesignator=C10 NewDesignator=C3
+Change Component Designator: OldDesignator=C34 NewDesignator=C35
+Change Component Designator: OldDesignator=C35 NewDesignator=C34
+Change Component Designator: OldDesignator=C37 NewDesignator=C36
+Change Component Designator: OldDesignator=R3 NewDesignator=R4
+Change Component Designator: OldDesignator=R5 NewDesignator=R7
+Change Component Designator: OldDesignator=R8 NewDesignator=R9
+Change Component Designator: OldDesignator=R9 NewDesignator=R10
+Change Component Designator: OldDesignator=R10 NewDesignator=R11
+Change Component Designator: OldDesignator=R11 NewDesignator=R12
+Change Component Designator: OldDesignator=R12 NewDesignator=R13
+Change Component Designator: OldDesignator=R13 NewDesignator=R14
+Change Component Designator: OldDesignator=R14 NewDesignator=R15
+Change Component Designator: OldDesignator=R15 NewDesignator=R16
+Change Component Designator: OldDesignator=R16 NewDesignator=R17
+Change Component Designator: OldDesignator=R17 NewDesignator=R18
+Change Component Designator: OldDesignator=R18 NewDesignator=R19
+Change Component Designator: OldDesignator=R19 NewDesignator=R20
+Change Component Designator: OldDesignator=R20 NewDesignator=R21
+Change Component Designator: OldDesignator=R21 NewDesignator=R22
+Change Component Designator: OldDesignator=R22 NewDesignator=R23
+Change Component Designator: OldDesignator=R23 NewDesignator=R24
+Change Component Designator: OldDesignator=R24 NewDesignator=R25
+Change Component Designator: OldDesignator=R25 NewDesignator=R26
+Change Component Designator: OldDesignator=R26 NewDesignator=R27
+Change Component Designator: OldDesignator=R27 NewDesignator=R28
+Change Component Designator: OldDesignator=R28 NewDesignator=R29
+Change Component Designator: OldDesignator=R29 NewDesignator=R30
+Change Component Designator: OldDesignator=R100 NewDesignator=R3
+Change Component Designator: OldDesignator=R200 NewDesignator=R6
+Change Component Designator: OldDesignator=R1000 NewDesignator=R5
+Change Component Designator: OldDesignator=R2000 NewDesignator=R8
+Change Component Designator: OldDesignator=Status1 NewDesignator=D1
+Add Pin To Net: Unknown Pin: Pin U8-29
+Change Net Name : Old Net Name=Net1_2 New Net Name=NetD2_2
+Change Net Name : Old Net Name=Net2_2 New Net Name=NetD3_2
+Change Net Name : Old Net Name=Net3_2 New Net Name=NetD4_2
+Change Net Name : Old Net Name=NetC2_1 New Net Name=NetC4_1
+Change Net Name : Old Net Name=NetC2_2 New Net Name=NetC4_2
+Change Net Name : Old Net Name=NetR2_1 New Net Name=NetD1_2
+Change Net Name : Old Net Name=NetR8_2 New Net Name=NetR9_2
+Change Net Name : Old Net Name=NetR9_2 New Net Name=NetR10_2
+Change Net Name : Old Net Name=NetR23_2 New Net Name=NetR24_2
+Change Net Name : Old Net Name=NetR26_2 New Net Name=NetR27_2
+Change Net Name : Old Net Name=NetR28_2 New Net Name=NetR29_2
+Change Net Name : Old Net Name=NetR29_2 New Net Name=NetR30_2
+Added Member To Class: ClassName=FlightController Member=Component R4 1K
+Added Member To Class: ClassName=FlightController Member=Component R7 2K
+Added Member To Class: ClassName=FlightController Member=Component R30 1K

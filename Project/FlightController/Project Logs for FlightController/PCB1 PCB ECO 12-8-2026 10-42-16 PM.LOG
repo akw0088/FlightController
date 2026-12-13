@@ -1,0 +1,10 @@
+Removed Pin From Net: NetName=GND Pin=J1-A7
+Removed Pin From Net: NetName=GND Pin=J1-B7
+Removed Pin From Net: NetName=GND Pin=U11-3
+Add Pin To Net: Unknown Pin: Pin U8-29
+Added Pin To Net: NetName=NetJ1_A7 Pin=J1-A7
+Added Pin To Net: NetName=NetJ1_A7 Pin=J1-B7
+Added Pin To Net: NetName=NetJ1_A7 Pin=U11-3
+Added Net: Name=NetJ1_A7
+Add Differential Pair: Number of nets in differential pair NetJ1_A7 is 1 instead of 2
+Add Differential Pair: Number of nets in differential pair NetR22_1_1 is 1 instead of 2

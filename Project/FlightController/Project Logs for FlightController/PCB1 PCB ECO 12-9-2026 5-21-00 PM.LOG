@@ -1,0 +1,71 @@
+Removed Pin From Net: NetName=VBAT_PAD Pin=C503-1
+Removed Pin From Net: NetName=GND Pin=C503-2
+Removed Pin From Net: NetName=VBAT_PAD Pin=C504-1
+Removed Pin From Net: NetName=GND Pin=C504-2
+Removed Member From Class: ClassName=FlightController Member=C503
+Removed Member From Class: ClassName=FlightController Member=C504
+Change Component Footprint: Designator=C10uF_300 Old Footprint=FP-GRM188-0_1-e0_2_0_55-IPC_A New Footprint=CAP_0805_H145
+Change Component Footprint: Designator=C10uF_301 Old Footprint=FP-GRM188-0_1-e0_2_0_55-IPC_A New Footprint=CAP_0805_H145
+Change Component Comment : Designator=C10uF_300 Old Comment=10uF New Comment=GRM21BR61H106KE43L
+Change Component Comment : Designator=C10uF_301 Old Comment=10uF New Comment=GRM21BR61H106KE43L
+Change Managed Component Library Link : Designator=C10uF_300 Old VaultGUID=B7D15EC3-160A-466F-A46C-7801FE6295A7 New VaultGUID=1277FCA3-1105-4022-A5FC-744C3BB1DE46 Old ItemGUID=3F1FDB09-9931-43B7-B80F-88673FF926CD New ItemGUID=1c5d1564-b3c4-48f8-8e29-94a316a27311 Old RevisionGUID=937773BC-2271-489F-837A-E58975DBF117 New RevisionGUID=9b8bab19-e9b5-49ac-a7c5-b21cc4a1418b
+Change Managed Component Library Link : Designator=C10uF_301 Old VaultGUID=B7D15EC3-160A-466F-A46C-7801FE6295A7 New VaultGUID=1277FCA3-1105-4022-A5FC-744C3BB1DE46 Old ItemGUID=3F1FDB09-9931-43B7-B80F-88673FF926CD New ItemGUID=1c5d1564-b3c4-48f8-8e29-94a316a27311 Old RevisionGUID=937773BC-2271-489F-837A-E58975DBF117 New RevisionGUID=9b8bab19-e9b5-49ac-a7c5-b21cc4a1418b
+Change component parameters: Designator = "C10uF_300" ("C10uF_300"); Footprint = "FP-GRM188-0_1-e0_2_0_55-IPC_A"; UniqueID = "\FXMQMWQL" ("\FXMQMWQL")
+Change component parameters (AddParameter): Name = "Capacitor Type"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Case/Package"; Value = "0805"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Max Operating Temperature"; Value = "85°C"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Min Operating Temperature"; Value = "-55°C"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Mounting Technology"; Value = "Surface Mount"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Pins"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Ripple Current"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Ripple Current (AC)"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "RoHS Compliant"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Tolerance"; Value = "10%"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = "10µF"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Voltage Rating"; Value = "50V"; VariantName = "[No Variations]"
+Change component parameters: Designator = "C10uF_301" ("C10uF_301"); Footprint = "FP-GRM188-0_1-e0_2_0_55-IPC_A"; UniqueID = "\CHSCSHGK" ("\CHSCSHGK")
+Change component parameters (AddParameter): Name = "Capacitor Type"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Case/Package"; Value = "0805"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Max Operating Temperature"; Value = "85°C"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Min Operating Temperature"; Value = "-55°C"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Mounting Technology"; Value = "Surface Mount"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Pins"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Ripple Current"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Ripple Current (AC)"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "RoHS Compliant"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Tolerance"; Value = "10%"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = "10µF"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Voltage Rating"; Value = "50V"; VariantName = "[No Variations]"
+Added Component: Designator=C10uF_503(CAP_0805_H145)
+Add component (AddParameter): Name = "Capacitor Type"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Case/Package"; Value = "0805"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Max Operating Temperature"; Value = "85°C"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Min Operating Temperature"; Value = "-55°C"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Mounting Technology"; Value = "Surface Mount"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Pins"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Ripple Current"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Ripple Current (AC)"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "RoHS Compliant"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Tolerance"; Value = "10%"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "10µF"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Voltage Rating"; Value = "50V"; VariantName = "[No Variations]"
+Added Component: Designator=C10uF_504(CAP_0805_H145)
+Add component (AddParameter): Name = "Capacitor Type"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Case/Package"; Value = "0805"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Max Operating Temperature"; Value = "85°C"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Min Operating Temperature"; Value = "-55°C"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Mounting Technology"; Value = "Surface Mount"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Pins"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Ripple Current"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Ripple Current (AC)"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "RoHS Compliant"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Tolerance"; Value = "10%"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "10µF"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Voltage Rating"; Value = "50V"; VariantName = "[No Variations]"
+Added Pin To Net: NetName=VBAT_PAD Pin=C10uF_503-1
+Added Pin To Net: NetName=GND Pin=C10uF_503-2
+Added Pin To Net: NetName=VBAT_PAD Pin=C10uF_504-1
+Added Pin To Net: NetName=GND Pin=C10uF_504-2
+Add Pin To Net: Unknown Pin: Pin U8-29
+Added Member To Class: ClassName=FlightController Member=Component C10uF_503 GRM21BR61H106KE43L
+Added Member To Class: ClassName=FlightController Member=Component C10uF_504 GRM21BR61H106KE43L

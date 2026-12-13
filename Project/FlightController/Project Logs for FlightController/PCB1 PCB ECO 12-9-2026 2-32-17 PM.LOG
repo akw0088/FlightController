@@ -1,0 +1,3 @@
+Removed Pin From Net: NetName=5V Pin=R6_LED-2
+Added Pin To Net: NetName=5V_SYS Pin=R6_LED-2
+Add Pin To Net: Unknown Pin: Pin U8-29

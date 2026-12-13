@@ -1,0 +1,18 @@
+Removed Pin From Net: NetName=9V Pin=R82_500-1
+Removed Pin From Net: NetName=NetR8.06k_501_1 Pin=R82_500-2
+Removed Member From Class: ClassName=FlightController Member=R82_500
+Added Component: Designator=R100k_500(RESC1608X55X25ML10T15)
+Add component (AddParameter): Name = "Case/Package"; Value = "0603"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Max Operating Temperature"; Value = "155°C"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Min Operating Temperature"; Value = "-55°C"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Mounting Technology"; Value = "SM"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Pins"; Value = "2"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Power"; Value = "100mW"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "RoHS Compliant"; Value = "True"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Tolerance"; Value = "1%"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "100k"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Voltage Rating"; Value = "50V"; VariantName = "[No Variations]"
+Added Pin To Net: NetName=9V Pin=R100k_500-1
+Added Pin To Net: NetName=NetR8.06k_501_1 Pin=R100k_500-2
+Add Pin To Net: Unknown Pin: Pin U8-29
+Added Member To Class: ClassName=FlightController Member=Component R100k_500 Resistor 100k +/-1% 0603 100 mW

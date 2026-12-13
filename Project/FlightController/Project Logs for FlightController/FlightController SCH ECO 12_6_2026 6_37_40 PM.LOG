@@ -1,0 +1,136 @@
+Removed Parameter Manufacturer Part Number:B3U-1000P-B from Part SW1
+Removed Parameter Manufacturer Part Number:BAT54C,215 from Part D1
+Removed Parameter Manufacturer Part Number:C0402C104K8PACTU from Part C100nf
+Removed Parameter Manufacturer Part Number:C0402C104K8PACTU from Part C100nf_1
+Removed Parameter Manufacturer Part Number:C0402C104K8PACTU from Part C100nf_2
+Removed Parameter Manufacturer Part Number:C0402C104K8PACTU from Part C100nf_3
+Removed Parameter Manufacturer Part Number:C0402C104K8PACTU from Part C100nf_4
+Removed Parameter Manufacturer Part Number:C0402C104K8PACTU from Part C100nf_5
+Removed Parameter Manufacturer Part Number:C0402C104K8PACTU from Part C100nf_6
+Removed Parameter Manufacturer Part Number:C0402C104K8PACTU from Part C100nf_7
+Removed Parameter Manufacturer Part Number:C0402C104K8PACTU from Part C100nf_8
+Removed Parameter Manufacturer Part Number:C0402C104K8PACTU from Part C100nf_B1
+Removed Parameter Manufacturer Part Number:C0402C104K8PACTU from Part C100nf_B2
+Removed Parameter Manufacturer Part Number:C0805C180J5GACTU from Part C18pf_1
+Removed Parameter Manufacturer Part Number:C0805C180J5GACTU from Part CC18pf_2
+Removed Parameter Manufacturer Part Number:GRM32ER60J107ME20L from Part C100uf_3
+Removed Parameter Manufacturer Part Number:GRM32ER60J107ME20L from Part C100uf_4
+Removed Parameter Manufacturer Part Number:GRM155R71C104KA88D from Part C0.1uf_1
+Removed Parameter Manufacturer Part Number:GRM155R71C104KA88D from Part C0.1uf_2
+Removed Parameter Manufacturer Part Number:GRM155R71C104KA88D from Part C0.1uf_5
+Removed Parameter Manufacturer Part Number:GRM155R71C104KA88D from Part C0.1uf_6
+Removed Parameter Manufacturer Part Number:GRM155R71C104KA88D from Part C0.1uf_7
+Removed Parameter Manufacturer Part Number:GRM155R71C104KA88D from Part C0.1uf_8
+Removed Parameter Manufacturer Part Number:MAX7456EUI+T from Part U8
+Removed Parameter Manufacturer Part Number:SML-210MTT86 from Part 3.3V
+Removed Parameter Manufacturer Part Number:SML-210MTT86 from Part 5V
+Removed Parameter Manufacturer Part Number:SML-210MTT86 from Part 9V
+Removed Parameter Manufacturer Part Number:SML-210MTT86 from Part Status
+Removed Parameter Manufacturer Part Number:UA78L05CPK from Part U5
+Removed Parameter Manufacturer:JST from Part P1
+Removed Parameter Manufacturer:JST from Part P2
+Removed Parameter Manufacturer:JST from Part P3
+Removed Parameter Manufacturer:JST from Part P5
+Removed Parameter Manufacturer:Kemet from Part C100nf
+Removed Parameter Manufacturer:Kemet from Part C100nf_1
+Removed Parameter Manufacturer:Kemet from Part C100nf_2
+Removed Parameter Manufacturer:Kemet from Part C100nf_3
+Removed Parameter Manufacturer:Kemet from Part C100nf_4
+Removed Parameter Manufacturer:Kemet from Part C100nf_5
+Removed Parameter Manufacturer:Kemet from Part C100nf_6
+Removed Parameter Manufacturer:Kemet from Part C100nf_7
+Removed Parameter Manufacturer:Kemet from Part C100nf_8
+Removed Parameter Manufacturer:Kemet from Part C100nf_B1
+Removed Parameter Manufacturer:Kemet from Part C100nf_B2
+Removed Parameter Manufacturer:KEMET from Part C18pf_1
+Removed Parameter Manufacturer:KEMET from Part CC18pf_2
+Removed Parameter Manufacturer:Maxim Integrated from Part U8
+Removed Parameter Manufacturer:Molex from Part CD1
+Removed Parameter Manufacturer:Molex from Part J1
+Removed Parameter Manufacturer:Murata from Part C0.1uf_1
+Removed Parameter Manufacturer:Murata from Part C0.1uf_2
+Removed Parameter Manufacturer:Murata from Part C0.1uf_5
+Removed Parameter Manufacturer:Murata from Part C0.1uf_6
+Removed Parameter Manufacturer:Murata from Part C0.1uf_7
+Removed Parameter Manufacturer:Murata from Part C0.1uf_8
+Removed Parameter Manufacturer:Murata from Part C2.2uf_1
+Removed Parameter Manufacturer:Murata from Part C100uf_3
+Removed Parameter Manufacturer:Murata from Part C100uf_4
+Removed Parameter Manufacturer:Murata from Part X1
+Removed Parameter Manufacturer:Nexperia from Part D1
+Removed Parameter Manufacturer:Omron from Part SW1
+Removed Parameter Manufacturer:Panasonic from Part R75_1
+Removed Parameter Manufacturer:Panasonic from Part R75_2
+Removed Parameter Manufacturer:ROHM from Part 3.3V
+Removed Parameter Manufacturer:ROHM from Part 5V
+Removed Parameter Manufacturer:ROHM from Part 9V
+Removed Parameter Manufacturer:ROHM from Part Status
+Removed Parameter Manufacturer:Texas Instruments from Part U5
+Removed Parameter Manufacturer:Vishay Dale from Part R2.2K_1
+Removed Parameter Manufacturer:Vishay Dale from Part R2.2K_2
+Removed Parameter Manufacturer:Vishay Dale from Part R6_LED
+Removed Parameter Manufacturer:Vishay Dale from Part R7_LED
+Removed Parameter Manufacturer:Vishay Dale from Part R8_LED
+Removed Parameter Manufacturer:Vishay Dale from Part R22_1
+Removed Parameter Manufacturer:Vishay Dale from Part R22_2
+Removed Parameter Manufacturer:Vishay Semiconductor from Part R10K_1
+Removed Parameter Manufacturer:Vishay Semiconductor from Part R10K_2
+Removed Parameter Manufacturer:Vishay Semiconductor from Part R10K_3
+Removed Parameter Manufacturer:Vishay Semiconductor from Part R10K_4
+Removed Parameter Manufacturer:Vishay Semiconductor from Part R10K_RESET
+Removed Parameter Manufacturer:Vishay Semiconductor from Part R10K_VBAT
+Removed Parameter Manufacturer:Vishay Semiconductor from Part R100K_VBAT
+Change Component Parameter Comment in C0.1uf_1 Old= New=0.1uF
+Change Component Parameter Comment in C0.1uf_2 Old= New=0.1uF
+Change Component Parameter Comment in C0.1uf_5 Old= New=0.1uF
+Change Component Parameter Comment in C0.1uf_6 Old= New=0.1uF
+Change Component Parameter Comment in C0.1uf_7 Old= New=0.1uF
+Change Component Parameter Comment in C0.1uf_8 Old= New=0.1uF
+Change Component Parameter Comment in C0.47uf_2 Old= New=0.47uF
+Change Component Parameter Comment in C2.2uf_1 Old= New=2.2uF
+Change Component Parameter Comment in C10u_1 Old= New=10uF
+Change Component Parameter Comment in C10uf_2 Old= New=10uF
+Change Component Parameter Comment in C10uf_3 Old= New=10uF
+Change Component Parameter Comment in C10uf_4 Old= New=10uF
+Change Component Parameter Comment in C10uf_100 Old= New=10uF
+Change Component Parameter Comment in C10uf_103 Old= New=10uF
+Change Component Parameter Comment in C18pf_1 Old= New=18pF
+Change Component Parameter Comment in C22_uf_2 Old= New=22uF
+Change Component Parameter Comment in C22uf Old= New=22uF
+Change Component Parameter Comment in C22uF Old= New=22uF
+Change Component Parameter Comment in C22uf_4 Old= New=22uF
+Change Component Parameter Comment in C100nf Old= New=100nF
+Change Component Parameter Comment in C100nf Old= New=100nF
+Change Component Parameter Comment in C100nf_1 Old= New=100nF
+Change Component Parameter Comment in C100nf_2 Old= New=100nF
+Change Component Parameter Comment in C100nf_3 Old= New=100nF
+Change Component Parameter Comment in C100nf_4 Old= New=100nF
+Change Component Parameter Comment in C100nf_5 Old= New=100nF
+Change Component Parameter Comment in C100nf_6 Old= New=100nF
+Change Component Parameter Comment in C100nf_7 Old= New=100nF
+Change Component Parameter Comment in C100nf_8 Old= New=100nF
+Change Component Parameter Comment in C100nf_101 Old= New=100nF
+Change Component Parameter Comment in C100nf_B1 Old= New=100nF
+Change Component Parameter Comment in C100nf_B2 Old= New=100nF
+Change Component Parameter Comment in C100uf_3 Old= New=100nF
+Change Component Parameter Comment in C100uf_4 Old= New=100nF
+Change Component Parameter Comment in CC10uf_101 Old= New=10uF
+Change Component Parameter Comment in CC18pf_2 Old= New=18pF
+Change Component Parameter Comment in L10uH Old= New=10uH
+Change Component Parameter Comment in R2.2K_1 Old= New=2.2K
+Change Component Parameter Comment in R2.2K_2 Old= New=2.2K
+Change Component Parameter Comment in R6_LED Old= New=2K
+Change Component Parameter Comment in R7_LED Old= New=2K
+Change Component Parameter Comment in R8_LED Old= New=2K
+Change Component Parameter Comment in R10K_1 Old= New=10K
+Change Component Parameter Comment in R10K_2 Old= New=10K
+Change Component Parameter Comment in R10K_3 Old= New=10K
+Change Component Parameter Comment in R10K_4 Old= New=10K
+Change Component Parameter Comment in R10K_RESET Old= New=10K
+Change Component Parameter Comment in R10K_VBAT Old= New=10K
+Change Component Parameter Comment in R20 Old= New=20R
+Change Component Parameter Comment in R22_1 Old= New=22R
+Change Component Parameter Comment in R22_2 Old= New=22R
+Change Component Parameter Comment in R75_1 Old= New=75R
+Change Component Parameter Comment in R75_2 Old= New=75R
+Change Component Parameter Comment in R100K_VBAT Old= New=100K

@@ -1,0 +1,13 @@
+Removed Pin From Net: NetName=LED_STRIP Pin=P3-5
+Removed Pin From Net: NetName=BEEPER_PIN Pin=P4-3
+Added Pin To Net: NetName=LED_OUT Pin=P3-5
+Added Pin To Net: NetName=BEEPER_OUT Pin=P4-3
+Add Pin To Net: Unknown Pin: Pin U8-29
+Added Member To Class: ClassName=FlightController Member=Component R20 1K
+Added Member To Class: ClassName=FlightController Member=Component R21 1K
+Added Member To Class: ClassName=FlightController Member=Component R22 10K
+Added Member To Class: ClassName=FlightController Member=Component R23 10K
+Added Member To Class: ClassName=FlightController Member=Component R24 10K
+Added Member To Class: ClassName=FlightController Member=Component R27 75R
+Added Member To Class: ClassName=FlightController Member=Component R28 10K
+Added Member To Class: ClassName=FlightController Member=Component R30 4K7

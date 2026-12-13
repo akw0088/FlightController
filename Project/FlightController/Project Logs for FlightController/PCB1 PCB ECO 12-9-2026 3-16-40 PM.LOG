@@ -1,0 +1,17 @@
+Change Component Footprint: Designator=C100uf_3 Old Footprint=FP-GRM32-0_3-MFG New Footprint=CAP_0603
+Change Component Comment : Designator=C100uf_3 Old Comment=100nF New Comment=CL10A226MPCNUBE
+Change Managed Component Library Link : Designator=C100uf_3 Old VaultGUID=B7D15EC3-160A-466F-A46C-7801FE6295A7 New VaultGUID=1277FCA3-1105-4022-A5FC-744C3BB1DE46 Old ItemGUID=7D666AA4-F8C8-408A-870A-291D9B2CA879 New ItemGUID=4264d923-f008-4896-8bc2-0ea1b4dec98b Old RevisionGUID=22ECE9C9-62A2-4D65-8CB9-9BB780DBC4A1 New RevisionGUID=cbed91b8-869d-453c-afde-bf204eff8297
+Change component parameters: Designator = "C100uf_3" ("C100uf_3"); Footprint = "FP-GRM32-0_3-MFG"; UniqueID = "\TTDYOZSW" ("\TTDYOZSW")
+Change component parameters (AddParameter): Name = "Capacitor Type"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Case/Package"; Value = "0603"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Max Operating Temperature"; Value = "85°C"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Min Operating Temperature"; Value = "-55°C"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Mounting Technology"; Value = "Surface Mount"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Pins"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Ripple Current"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Ripple Current (AC)"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "RoHS Compliant"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Tolerance"; Value = "20%"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = "22µF"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Voltage Rating"; Value = "10V"; VariantName = "[No Variations]"
+Add Pin To Net: Unknown Pin: Pin U8-29

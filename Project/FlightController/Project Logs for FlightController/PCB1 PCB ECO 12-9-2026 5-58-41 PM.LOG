@@ -1,0 +1,105 @@
+Removed Member From Class: ClassName=FlightController Member=U10
+Change Component Designator: OldDesignator=3.3V NewDesignator=1
+Change Component Designator: OldDesignator=5V NewDesignator=2
+Change Component Designator: OldDesignator=9V NewDesignator=3
+Change Component Designator: OldDesignator=C0.1uf_1 NewDesignator=C5
+Change Component Designator: OldDesignator=C0.1uf_2 NewDesignator=C10
+Change Component Designator: OldDesignator=C0.1uf_5 NewDesignator=C30
+Change Component Designator: OldDesignator=C0.1uf_6 NewDesignator=C33
+Change Component Designator: OldDesignator=C0.1uf_7 NewDesignator=C35
+Change Component Designator: OldDesignator=C0.1uf_8 NewDesignator=C37
+Change Component Designator: OldDesignator=C1uF_100 NewDesignator=C15
+Change Component Designator: OldDesignator=C2.2uf_1 NewDesignator=C27
+Change Component Designator: OldDesignator=C2.2uF_4 NewDesignator=C4
+Change Component Designator: OldDesignator=C10u_1 NewDesignator=C19
+Change Component Designator: OldDesignator=C10uf_3 NewDesignator=C28
+Change Component Designator: OldDesignator=C10uf_4 NewDesignator=C6
+Change Component Designator: OldDesignator=C10uF_102 NewDesignator=C16
+Change Component Designator: OldDesignator=C10uF_300 NewDesignator=C17
+Change Component Designator: OldDesignator=C10uF_301 NewDesignator=C18
+Change Component Designator: OldDesignator=C10uF_503 NewDesignator=C8
+Change Component Designator: OldDesignator=C10uF_504 NewDesignator=C9
+Change Component Designator: OldDesignator=C18pf_1 NewDesignator=C36
+Change Component Designator: OldDesignator=C22uf_4 NewDesignator=C31
+Change Component Designator: OldDesignator=C22uf_301 NewDesignator=C14
+Change Component Designator: OldDesignator=C22uF_300 NewDesignator=C12
+Change Component Designator: OldDesignator=C22uF_501 NewDesignator=C1
+Change Component Designator: OldDesignator=C22uF_502 NewDesignator=C3
+Change Component Designator: OldDesignator=C100nf_1 NewDesignator=C23
+Change Component Designator: OldDesignator=C100nf_2 NewDesignator=C20
+Change Component Designator: OldDesignator=C100nf_3 NewDesignator=C24
+Change Component Designator: OldDesignator=C100nf_4 NewDesignator=C21
+Change Component Designator: OldDesignator=C100nf_5 NewDesignator=C26
+Change Component Designator: OldDesignator=C100nf_6 NewDesignator=C25
+Change Component Designator: OldDesignator=C100nf_7 NewDesignator=C22
+Change Component Designator: OldDesignator=C100nf_8 NewDesignator=C29
+Change Component Designator: OldDesignator=C100nf_300 NewDesignator=C34
+Change Component Designator: OldDesignator=C100nf_B1 NewDesignator=C11
+Change Component Designator: OldDesignator=C100nf_B2 NewDesignator=C7
+Change Component Designator: OldDesignator=C100uf_3 NewDesignator=C32
+Change Component Designator: OldDesignator=C600 NewDesignator=C2
+Change Component Designator: OldDesignator=C700 NewDesignator=C13
+Change Component Designator: OldDesignator=CC18pf_2 NewDesignator=CC1
+Change Component Designator: OldDesignator=L1 NewDesignator=L2
+Change Component Designator: OldDesignator=L2 NewDesignator=L1
+Change Component Designator: OldDesignator=P5 NewDesignator=P4
+Change Component Designator: OldDesignator=R1K_1 NewDesignator=R29
+Change Component Designator: OldDesignator=R1K_2 NewDesignator=R28
+Change Component Designator: OldDesignator=R1K_3 NewDesignator=R26
+Change Component Designator: OldDesignator=R2.2K_1 NewDesignator=R13
+Change Component Designator: OldDesignator=R2.2K_2 NewDesignator=R14
+Change Component Designator: OldDesignator=R4.7K_1 NewDesignator=R25
+Change Component Designator: OldDesignator=R4_LED NewDesignator=R2
+Change Component Designator: OldDesignator=R5_LED NewDesignator=R3
+Change Component Designator: OldDesignator=R6_LED NewDesignator=R5
+Change Component Designator: OldDesignator=R7.5k_301 NewDesignator=R10
+Change Component Designator: OldDesignator=R7_LED NewDesignator=R6
+Change Component Designator: OldDesignator=R8.06k_501 NewDesignator=R4
+Change Component Designator: OldDesignator=R8_LED NewDesignator=R7
+Change Component Designator: OldDesignator=R10k_100 NewDesignator=R11
+Change Component Designator: OldDesignator=R10K_1 NewDesignator=R15
+Change Component Designator: OldDesignator=R10K_2 NewDesignator=R12
+Change Component Designator: OldDesignator=R10K_3 NewDesignator=R19
+Change Component Designator: OldDesignator=R10K_4 NewDesignator=R27
+Change Component Designator: OldDesignator=R10K_RESET NewDesignator=R23
+Change Component Designator: OldDesignator=R10K_VBAT NewDesignator=R18
+Change Component Designator: OldDesignator=R22_1 NewDesignator=R20
+Change Component Designator: OldDesignator=R22_2 NewDesignator=R21
+Change Component Designator: OldDesignator=R33k_100 NewDesignator=R9
+Change Component Designator: OldDesignator=R39k_300 NewDesignator=R8
+Change Component Designator: OldDesignator=R75_1 NewDesignator=R22
+Change Component Designator: OldDesignator=R75_2 NewDesignator=R24
+Change Component Designator: OldDesignator=R100k_500 NewDesignator=R1
+Change Component Designator: OldDesignator=R100K_VBAT NewDesignator=R17
+Change Component Designator: OldDesignator=R150_1 NewDesignator=R16
+Change Component Designator: OldDesignator=Status NewDesignator=Status1
+Change Component Designator: OldDesignator=U1 NewDesignator=U7
+Change Component Designator: OldDesignator=U2 NewDesignator=U1
+Change Component Designator: OldDesignator=U6 NewDesignator=U2
+Change Component Designator: OldDesignator=U10 NewDesignator=U6
+Change Component Designator: OldDesignator=U11 NewDesignator=U9
+Change Component Designator: OldDesignator=U12 NewDesignator=U4
+Change Component Designator: OldDesignator=U101 NewDesignator=U5
+Change Component Designator: OldDesignator=Y2 NewDesignator=Y1
+Add Pin To Net: Unknown Pin: Pin U8-29
+Change Net Name : Old Net Name=Net3.3V_2 New Net Name=Net1_2
+Change Net Name : Old Net Name=Net5V_2 New Net Name=Net2_2
+Change Net Name : Old Net Name=Net9V_2 New Net Name=Net3_2
+Change Net Name : Old Net Name=NetC0.1uf_5_2 New Net Name=NetC30_2
+Change Net Name : Old Net Name=NetC22uf_4_1 New Net Name=NetC31_1
+Change Net Name : Old Net Name=NetC22uf_4_2 New Net Name=NetC31_2
+Change Net Name : Old Net Name=NetC100uf_3_1 New Net Name=NetC32_1
+Change Net Name : Old Net Name=NetC600_1 New Net Name=NetC2_1
+Change Net Name : Old Net Name=NetC600_2 New Net Name=NetC2_2
+Change Net Name : Old Net Name=NetC700_1 New Net Name=NetC13_1
+Change Net Name : Old Net Name=NetC700_2 New Net Name=NetC13_2
+Change Net Name : Old Net Name=NetR1K_1_2 New Net Name=NetR29_2
+Change Net Name : Old Net Name=NetR1K_2_2 New Net Name=NetR28_2
+Change Net Name : Old Net Name=NetR1K_3_2 New Net Name=NetR26_2
+Change Net Name : Old Net Name=NetR4_LED_1 New Net Name=NetR2_1
+Change Net Name : Old Net Name=NetR7.5k_301_1 New Net Name=NetR8_2
+Change Net Name : Old Net Name=NetR7_LED_2 New Net Name=NetR6_2
+Change Net Name : Old Net Name=NetR8.06k_501_1 New Net Name=NetR1_2
+Change Net Name : Old Net Name=NetR10k_100_1 New Net Name=NetR9_2
+Change Net Name : Old Net Name=NetR10K_RESET_2 New Net Name=NetR23_2
+Added Member To Class: ClassName=FlightController Member=Component U7 STM32F722RET6

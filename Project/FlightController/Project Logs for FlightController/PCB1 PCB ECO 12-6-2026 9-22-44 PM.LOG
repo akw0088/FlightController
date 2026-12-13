@@ -1,0 +1,55 @@
+Removed Pin From Net: NetName=5V Pin=L10H_200-2
+Removed Pin From Net: NetName=9V Pin=L10uH-2
+Removed Member From Class: ClassName=FlightController Member=L10H_200
+Removed Member From Class: ClassName=FlightController Member=L10uH
+Change Component Designator: OldDesignator= U9 NewDesignator=U9
+Change Component Designator: OldDesignator= U10 NewDesignator=U10
+Added Component: Designator=L6.8_101(IND_BOURNS_SRP5030TA)
+Add component (AddParameter): Name = "Case/Package"; Value = "2120"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Current Rating"; Value = "4A"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Max Current Rating"; Value = "4A"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Max Operating Temperature"; Value = "150°C"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Min Operating Temperature"; Value = "-55°C"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Mounting Technology"; Value = "Surface Mount"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Pins"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "RoHS Compliant"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Self Resonant Frequency"; Value = "19MHz"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Tolerance"; Value = "20%"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "6.8µH"; VariantName = "[No Variations]"
+Added Component: Designator=L6.8uH_200(IND_BOURNS_SRP5030TA)
+Add component (AddParameter): Name = "Case/Package"; Value = "2120"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Current Rating"; Value = "4A"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Max Current Rating"; Value = "4A"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Max Operating Temperature"; Value = "150°C"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Min Operating Temperature"; Value = "-55°C"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Mounting Technology"; Value = "Surface Mount"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Pins"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "RoHS Compliant"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Self Resonant Frequency"; Value = "19MHz"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Tolerance"; Value = "20%"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "6.8µH"; VariantName = "[No Variations]"
+Added Pin To Net: NetName=9V Pin=L6.8_101-2
+Added Pin To Net: NetName=5V Pin=L6.8uH_200-2
+Add Pin To Net: Unknown Pin: Pin U8-29
+Change Net Name : Old Net Name=Net U9_1 New Net Name=NetR51K_1
+Change Net Name : Old Net Name=Net U9_2 New Net Name=NetC100nf_104_1
+Change Net Name : Old Net Name=Net U9_3 New Net Name=NetR1M_1
+Change Net Name : Old Net Name=Net U9_4 New Net Name=NetR20_2
+Change Net Name : Old Net Name=Net U9_8 New Net Name=NetR100K_3_1
+Change Net Name : Old Net Name=Net U10_1 New Net Name=NetR51K_1_1
+Change Net Name : Old Net Name=Net U10_2 New Net Name=NetC100nF_201_1
+Change Net Name : Old Net Name=Net U10_3 New Net Name=NetR1M_1_1
+Change Net Name : Old Net Name=Net U10_4 New Net Name=NetR20_200_2
+Change Net Name : Old Net Name=Net U10_8 New Net Name=NetR100K_200_1
+Added Pin To Net: NetName=NetC100nf_101_2 Pin=C100nf_101-2
+Added Pin To Net: NetName=NetC100nf_101_2 Pin=L6.8_101-1
+Added Pin To Net: NetName=NetC100nf_101_2 Pin=U9-6
+Added Net: Name=NetC100nf_101_2
+Added Pin To Net: NetName=NetC100nF_200_2 Pin=C100nF_200-2
+Added Pin To Net: NetName=NetC100nF_200_2 Pin=L6.8uH_200-1
+Added Pin To Net: NetName=NetC100nF_200_2 Pin=U10-6
+Added Net: Name=NetC100nF_200_2
+Added Member To Class: ClassName=FlightController Member=Component L6.8_101 SRP5030TA-6R8M
+Added Member To Class: ClassName=FlightController Member=Component L6.8uH_200 SRP5030TA-6R8M
+Added Member To Class: ClassName=FlightController Member=Component U9 MP9943GQ
+Added Member To Class: ClassName=FlightController Member=Component U10 MP9943GQ

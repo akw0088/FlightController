@@ -1,0 +1,27 @@
+Removed Pin From Net: NetName=MAX7456_SPI_CS Pin=U3-2
+Add Pin To Net: Unknown Pin: Pin U8-29
+Added Pin To Net: NetName=BARO_CS Pin=U3-2
+Added Pin To Net: NetName=BARO_CS Pin=U7-3
+Added Net: Name=BARO_CS
+Added Member To Class: ClassName=FlightController Member=Component C2 0.1uF
+Added Member To Class: ClassName=FlightController Member=Component C4 CL05B104KB54PNC
+Added Member To Class: ClassName=FlightController Member=Component C6 Capacitor 2,2µF +/-20% 10V 0402
+Added Member To Class: ClassName=FlightController Member=Component C8 100nF
+Added Member To Class: ClassName=FlightController Member=Component C9 GRM21BR61H106KE43L
+Added Member To Class: ClassName=FlightController Member=Component C34 0.1uF
+Added Member To Class: ClassName=FlightController Member=Component R3 1K
+Added Member To Class: ClassName=FlightController Member=Component R5 CR0603-16W-7151FT
+Added Member To Class: ClassName=FlightController Member=Component R8 0402WGF1002TCE
+Added Member To Class: ClassName=FlightController Member=Component R9 0402WGF3902TCE
+Added Member To Class: ClassName=FlightController Member=Component R10 0402WGF3302TCE
+Added Member To Class: ClassName=FlightController Member=Component R12 0402WGF1002TCE
+Added Member To Class: ClassName=FlightController Member=Component R14 2.2K
+Added Member To Class: ClassName=FlightController Member=Component R16 10K
+Added Member To Class: ClassName=FlightController Member=Component R17 150R
+Added Member To Class: ClassName=FlightController Member=Component R20 10K
+Added Member To Class: ClassName=FlightController Member=Component R21 22R
+Added Member To Class: ClassName=FlightController Member=Component R23 75R
+Added Member To Class: ClassName=FlightController Member=Component R25 75R
+Added Member To Class: ClassName=FlightController Member=Component R26 4K7
+Added Member To Class: ClassName=FlightController Member=Component R27 1K
+Added Member To Class: ClassName=FlightController Member=Component R29 1K

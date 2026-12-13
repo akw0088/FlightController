@@ -1,0 +1,20 @@
+Removed Pin From Net: NetName=GND Pin=C2.2uf_1-1
+Removed Pin From Net: NetName=MCU_VCAP1 Pin=C2.2uf_1-2
+Change Component Footprint: Designator=C2.2uf_1 Old Footprint=CAPC1608X90X35NL10T15 New Footprint=CAP_0603
+Change Managed Component Library Link : Designator=C2.2uf_1 Old VaultGUID=B7D15EC3-160A-466F-A46C-7801FE6295A7 New VaultGUID=1277FCA3-1105-4022-A5FC-744C3BB1DE46 Old ItemGUID=246FD6D3-1F0A-4D03-81C3-0B4DD53DA50F New ItemGUID=f09c3229-bab6-42a6-a730-bfc0d917289d Old RevisionGUID=5AB34BD9-0B86-4898-A51E-6253A4735652 New RevisionGUID=0151613e-f019-4acc-8768-866cf0bfeeea
+Change component parameters: Designator = "C2.2uf_1" ("C2.2uf_1"); Footprint = "CAPC1608X90X35NL10T15"; UniqueID = "\WXCCJGBK" ("\WXCCJGBK")
+Change component parameters (AddParameter): Name = "Capacitor Type"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Case/Package"; Value = "0603"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Max Operating Temperature"; Value = "85°C"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Min Operating Temperature"; Value = "-55°C"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Mounting Technology"; Value = "Surface Mount"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Pins"; Value = "2"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Ripple Current"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Ripple Current (AC)"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "RoHS Compliant"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Tolerance"; Value = "10%"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = "2.2µF"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Voltage Rating"; Value = "16V"; VariantName = "[No Variations]"
+Added Pin To Net: NetName=MCU_VCAP1 Pin=C2.2uf_1-1
+Added Pin To Net: NetName=GND Pin=C2.2uf_1-2
+Add Pin To Net: Unknown Pin: Pin U8-29
