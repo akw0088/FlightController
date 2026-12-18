@@ -5,8 +5,8 @@ C:\Users\awright\Desktop\FlightController\Project\FlightController\Project Outpu
 File Design Information:
 
 Date:       17/12/26
-Time:       15:59
-Revision:   41d5195eeb70bff86b9508cedfd5848602cd5395
+Time:       19:20
+Revision:   8fd43930d58552ab99f1101de9176cc3329c24f6
 Variant:    No variations
 Units used: mm
 
@@ -28,7 +28,7 @@ R8         0402WGF1002TCE                    TopLayer    Chip2PinSM127P600-8N   
 R5         CR0603-16W-7151FT                 TopLayer    RESC1608X55N                  38.1000mm    24.0030mm    180      "Chip Resistor 7.15kO ±1% 62.5mW ±100ppm/°C 0603 SMD 1.6mm × 800µm × 550µm"                                                                                                                                                                                       
 R6         "Resistor 100k +/-1% 0603 100 mW" TopLayer    RESC1608X55X25ML10T15         50.4190mm    32.8930mm    180      "Chip Resistor, 100 KOhm, +/- 1%, 0.1 W, -55 to 155 degC, 0603 (1608 Metric)"                                                                                                                                                                                     
 R3         1K                                TopLayer    FP-CRCW0603-e3-MFG            50.4190mm    34.2900mm    0        "RES Thick Film, 1kO, 1%, 0.1W, 100ppm/°C, 0603"                                                                                                                                                                                                                  
-R1         "Resistor 100k +/-1% 0603 100 mW" TopLayer    RESC1608X55X25ML10T15         47.8790mm    27.3050mm    180      "Chip Resistor, 100 KOhm, +/- 1%, 0.1 W, -55 to 155 degC, 0603 (1608 Metric)"                                                                                                                                                                                     
+R1         "Resistor 100k +/-1% 0603 100 mW" TopLayer    RESC1608X55X25ML10T15         47.7520mm    26.4160mm    90       "Chip Resistor, 100 KOhm, +/- 1%, 0.1 W, -55 to 155 degC, 0603 (1608 Metric)"                                                                                                                                                                                     
 C10        GRM21BR61H106KE43L                TopLayer    CAP_0805_H145                 50.5460mm    31.1150mm    180      "50V 10uF X5R ±10% 0805 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"                                                                                                                                                                                        
 C9         GRM21BR61H106KE43L                TopLayer    CAP_0805_H145                 50.5460mm    29.5910mm    180      "50V 10uF X5R ±10% 0805 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"                                                                                                                                                                                        
 C5         CL21A226MAQNNNE                   TopLayer    CAP_0805                      41.0210mm    24.0030mm    0        "Multilayer Ceramic Capacitor, 22 uF, 25 V, ± 20%, X5R, 0805 [2012 Metric]"                                                                                                                                                                                       
